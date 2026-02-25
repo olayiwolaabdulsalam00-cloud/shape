@@ -1,0 +1,826 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: monospace;
+}
+.kadi{
+ color: red;
+}
+.xxl{
+    width: 30px;
+    height: 30px;
+}
+.flexer{
+    display: flex;
+    gap: 10px;
+}
+ul{
+    font-size: 1.4rem;
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.panel{
+    position: absolute;
+    padding: 5px;
+    width: 60px;
+    display: none;
+}
+.leese{
+    list-style: none;
+    background-color: black;
+    color: white;
+    padding: 5px;
+}
+.leese:hover{
+    color: red;
+}
+header{
+    background-color: white;
+    height: 30px;
+    top: 0;
+    position: sticky;  
+    width: 100%;           
+}
+.jack{
+    display: flex;
+    gap: 220px;
+    margin-left: 25px;
+    margin-top: 20px;
+    align-items: center;
+}
+.post{
+    width: 25px;
+    height: 25px;
+}
+.crap{
+    display: flex;  
+    gap: 10px;
+}
+.pant{
+    width: 18px;
+    height: 20px;
+    background-color: red;
+    border-radius: 100%;
+}
+.kon{
+    display: flex;
+    position: relative;
+}
+#odo{
+    color: white;
+    margin-left: 3px;
+}
+.titan{
+    font-size: 1.3rem;
+    color: brown;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+span{
+    color: red;
+}
+.enjiu{
+    color: brown;
+    width: 250px;
+}
+.pee{
+    font-size: 1.1rem;
+    width: 300px;
+    margin-top: 5px;
+}
+.shop{
+    width: 100px;
+    height: 25px;
+    margin-top: 10px;
+    background-color: red;
+    border: none;
+    color: white;
+    border: 10px;
+    border-radius: 5px;
+}
+.hero{
+    height: 136px;
+    width: 110px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 3px;
+    margin-top: 20px;
+}
+.pitza{
+    height: 60px;
+    margin-left: 15px;
+    margin-top: 10px;
+}
+.pizza{
+    font-weight: bold;
+    margin-left: 10px;
+    font-size: 1.1rem;
+}
+.point{
+    color: brown;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+.fela{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.star{
+    width: 16px;
+    height: 16px;
+}
+.mad{
+    display: flex;
+    margin-left: 8px;
+}
+.hat{
+    height: 30px;
+    width: 30px;
+    background-color: brown;
+    justify-self: end;
+    border-radius: 10px 0px 10px 0px;
+}
+.white{
+    width: 23px;
+    height: 23px;
+    margin-left: 4px;
+    margin-top: 4px;
+}
+.fel{
+    display: flex;
+    white-space: nowrap;
+    gap: 4px;
+    align-items: center;
+}
+.pizz{
+    font-weight: bold;
+    margin-left: 5px;
+}
+.baba{
+    display: flex;
+    gap: 30px;
+}
+.scatter{
+ height: 200px;
+ width: 180px;
+ background-color: brown;
+ border-radius: 100px 20px 10px 10px;
+ margin-left: 200px;
+ margin-top: 50px;
+}
+.wayyo{
+    margin-top: 40px;
+    margin-left: 40px;
+}
+.scrat{
+    height: 170px;
+    margin-top: 10px;
+    margin-left: 17px;
+    margin-top: 20px;
+}
+.pampas{
+    width: 45px;
+    height: 45px;
+    border-radius: 100%;
+    box-shadow: 1px 1px 3px;
+    background-color: white;
+}
+.delivery{
+    width: 25px;
+    height: 25px;
+    margin-left: 11px;
+    margin-top: 8px;
+}
+.ade{
+    width: 150px;
+}
+.ven{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.turner{
+    display: flex;
+    align-items: center;
+}
+.sect-1{
+    padding-left: 25px;
+    padding-top: 40px;
+    background-color: white;
+    height: 350px;
+    box-shadow: 1px 1px 3px;
+    margin-top: 20px;
+}
+.diiv{
+    background-image: url(compimg/Chick\ wizz.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 180px;
+     width: 800px;
+     padding-left: 20px;
+     padding-top: 10px;
+}
+.free{
+    color: lightgray;
+}
+.pree{
+    color: lightgrey;
+}
+.peec{
+    background-image: url(compimg/Bg\ pizza.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 95px;
+     background-blend-mode: darken;
+     background-color: rgba(0, 0, 0, 0.116);
+     width: 285px;
+     padding-left: 15px;
+     padding-top: 5px;
+}
+.peet{
+    background-image: url(compimg/Soup.jpg);
+     background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 75px;
+     background-blend-mode: darken;
+     background-color: rgba(0, 0, 0, 0.116);
+     width: 285px;
+     margin-top: 10px;
+     padding-top: 5px;
+     padding-left: 15px;
+}
+.sect-2{
+    display: flex;
+    gap: 40px;
+    margin-left: 26px;
+    margin-top: 40px;
+}
+.best{
+    color: red;
+    margin-top: 30px;
+}
+.vab{
+    color: black;
+}
+.sect-3{
+    margin-left: 26px;
+}
+.cripsy{
+    height: 355px;
+    width: 200px;
+    background-color: pink;
+    cursor: pointer;
+}
+.cripsy:hover{
+    background-color: red;
+    color: white;
+    border-radius: 10px;
+}
+.urge{
+    height: 180px;
+    margin-left: 7px;
+}
+.kop{
+  margin-left: 10px;
+}
+.starw{
+    width: 20px;
+    height: 20px;
+}
+.sabertooth{
+    display:flex ;
+    margin-left: 6px;
+    margin-top: 5px;
+}
+.five{
+    font-size: 1.1rem;
+    margin-top: 6px;
+    font-weight: bold;
+}
+.rate{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.filet{
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.pounds{
+    margin-left: 11px;
+    margin-top: 5px;
+}
+.cart{
+    margin-left: 13px;
+    margin-top: 10px;
+    height: 30px;
+    width: 100px;
+    border: none;
+    border-radius: 10px;
+    background-color: darkviolet;
+    color: white;
+    cursor: pointer;
+}
+.cart:hover{
+    background-color: lightgray;
+    color: blue;
+}
+.cart:active{
+    background-color: magenta;
+    color: white;
+}
+.ure{
+    height: 195px;
+    margin-left: 30px;
+}
+.winch{
+    height: 184px;
+    margin-left: 25px;
+}
+.winh{
+     height: 184px;
+    margin-left: 37px;
+}
+.row-1{
+    display: flex;
+    gap: 40.4px;
+    margin-top: 20px;
+}
+.lad{
+    height: 110px;
+    margin-top: 70px;
+    margin-left: 20px;
+}
+.um{
+    height: 180px;
+    margin-left: 10px;
+}
+.winp{
+    height: 170px;
+    margin-left: 35px;
+    margin-top: 15px;
+}
+.row-2{
+    display: flex;
+    gap: 40.4px;
+    margin-top: 20px;
+}
+.morover{
+    height: 280px;
+    width: 320px;
+    background-color: brown;
+    border-radius: 30px 180px 10px 10px;
+    padding-top: 40px;
+}
+.calco{
+    height: 40px;
+    margin-left: 8px;
+}
+.shadow{
+    height: 75px;
+    width: 65px;
+    background-color: white;
+}
+.shadow p{
+    justify-self: center;
+}
+.femine{
+    height: 280px;
+}
+.mayowa{
+    display: flex;
+}
+.mantles{
+    height: 35px;
+    width: 130px;
+    background-color: white;
+    box-shadow: 1px 1px 3px;
+    margin-top: 170px;
+    display: flex;
+    gap: 5px;
+}
+.dev{
+    margin-top: 5px;
+    margin-left: 3px;
+}
+.key{
+    font-weight: bold;
+    color: red;
+}
+.audi{
+    font-weight: bold;
+}
+.eksd{
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+.eh-two{
+    width: 250px;
+    margin-top: 5px;
+}
+.iyami{
+    font-size: 1.2rem;
+    width: 320px;
+    margin-top: 5px;
+}
+.pinko{
+    height: 70px;
+    width: 100px;
+    background-color: bisque;
+    padding-top: 10px;
+}
+.pinko h2{
+    color: red;
+    justify-self: center;
+}
+.text{
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.papap{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+.sect-4{  
+    background-color: pink;
+}
+.dadaya{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    justify-self: center;
+    margin-top: 50px;
+    padding-top: 20px;
+    height: 350px;
+}
+.mpn{
+  width: 30px;
+  height: 30px;
+  padding: 5px;
+}   
+.winkk{
+    height: 180px;
+    margin-left: 40px;
+}
+.wigst{
+    height: 195px;
+    margin-left: 30px;
+}
+.mpn:active{
+    background-color: lightgrey;
+}
+.kop{
+    width:30px;
+    height: 30px;
+    padding: 5px;
+    display: none;
+}
+.wio{
+    height: 180px;
+    margin-left: 45px;
+}
+.kop:active{
+    background-color: lightgray;
+}
+.prosy{
+    display: none;
+}
+.mpn{
+    display: none;
+}
+
+@media(max-width:768px){
+  .jack{
+    gap: 80px;
+  }
+  .prosy{
+    display: block;
+  }
+  .hero{
+    width: 90px;
+  }
+  .pizza{
+    font-size: 0.9rem;
+  }
+  .pizz{
+    font-size: 0.8rem;
+  }
+  .point{
+    font-size: 1rem ;
+  }
+  .scatter{
+    height: 180px;
+    width: 140px;
+    margin-left: 50px;
+}
+.scrat{
+    height: 130px;
+    margin-top: 35px;
+}
+.wayyo{
+    margin-left: 15px;
+}
+.row-1{
+    /* display: block; */
+    /* margin-left: 100px; */
+}
+.row-2{
+    /* display: block; */
+}
+.cripsy{
+    margin-top: 20px;
+    width: 110px;
+    height: 300px;
+}
+.urge{
+    height: 105px;
+    margin-left: 5px;
+}
+.starw{
+    width: 12px;
+    height: 12px;
+}
+.ure{
+    height: 150px;
+    margin-left: 12px;
+}
+.winch{
+    height: 120px;
+    margin-left: 6px;
+}
+.winh{
+    height: 120px;
+    margin-left: 14px;
+}
+.rate{
+    gap: 10px;
+}
+.cart{
+    margin-left: 4px;
+}
+.filet{
+    margin-top: 3px;
+}
+.winp{
+    height: 75px;
+}
+.lad{
+    height: 60px;
+    margin-left: 10px;
+    margin-top: 60px;
+}
+.winkk{
+    height: 105px;
+    margin-left: 20px;
+}
+.wio{
+    height: 105px;
+    margin-left: 20px;
+}
+.um{
+    height: 90px;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+.wigst{
+    height: 120px;
+    margin-left: 14px;
+}
+.pant{
+    width: 14px;
+}
+#odo{
+    font-size: 0.8rem;
+    justify-self: center;
+    margin-top: 3px;
+}
+}
+
+@media(max-width:425px){
+  ul{
+    display: none;
+  }
+  .mpn{
+    display: block;
+  }
+  .jack{
+    gap: 60px;
+  }
+  .row-1{
+    display: block;
+    margin-left: 100px;
+  }
+  .peec{
+    width: 205px;
+  }
+  .peet{
+    width: 205px;
+  }
+  .sect-1{
+    height: 620px;
+  }
+  .turner{
+    display: block;
+  }
+  .scatter{
+    margin-left: 1px;
+  }
+  .ade{
+    width: 110px;
+  }
+  .cripsy{
+    margin-top: 20px;
+  }
+  .diiv{
+    width: 200px;
+}
+.row-2{
+    display: block;
+    margin-left: 100px;
+}
+.morover{
+    height: 200px;
+    width: 200px;
+}
+.dadaya{
+    display: block;
+}
+.femine{
+    height: 200px;
+}
+.marks{
+    margin-top: 30px;
+}
+.sect-4{
+    height: 550px;
+}
+}
+.oilp{
+    display: flex;
+    align-items: center;
+}
+
+@media(max-width:375px){
+     .jack{
+        gap: 50px;
+     }
+     .baba{
+        gap: 10px;
+     }
+     .scatter{
+        width: 120px;
+        height: 180px;
+        margin-left: 20px;
+     }
+     .scrat{
+        height: 120px;
+        margin-left: 9px;
+        margin-top: 40px;
+     }
+     .diiv{
+        width: 130px;
+        height: 90px;
+        padding-left: 10px;
+     }
+     .free{
+        font-size: 1.2rem;
+     }
+     .peec{
+        width: 125px;
+        height: 42px;
+     }.peet{
+        width: 125px;
+        height: 43px;
+        margin-top: 5px;
+     }
+}
+
+@media(max-width:320px){
+    .kadi{
+        font-size: 20px;
+    }
+    .xxl{
+        width: 24px;
+        height: 24px;
+    }
+    .mpn{
+        width: 20px;
+        height: 20px;
+        display: block;
+    }
+    .kop{
+        width: 20px;
+        height: 20px;
+    }
+    .crap{
+        gap: 5px;
+    }
+    .post{
+        width: 20px;
+        height: 20px;
+    }
+    .pant{
+        width: 13px;
+        height: 14px;
+    }
+    #odo{
+        font-size: 8px;
+    }
+    .hero{
+        width: 91px;
+        height: 133px;
+    }
+    .pizza{
+        font-size: 1rem;
+    }
+    .pizz{
+        font-size: 0.7rem;
+    }
+    .star{
+        width: 13px;
+        height: 13px;
+    }
+    .pampas{
+        width: 30px;
+        height: 30px;
+    }
+    .delivery{
+      width: 20px;
+      height: 20px;
+      margin-top: 5px;
+      margin-left: 6px;
+    }
+    .wayyo{
+        margin-left: 10px;
+    }
+    .scatter{
+        margin-left: 0;
+    }
+}
+
+/* @media(max-width:1024px){
+    .jack{
+        gap: 160px;
+    }
+    .prosy{
+        display: none;
+    }
+    .wayyo{
+        margin-left: 20px;
+    }
+    .scatter{
+        margin-left: 100px;
+    }
+    .cripsy{
+      width: 165px;
+    }
+    .urge{
+        height: 160px;
+        margin-bottom: 35px;
+    }
+    .starw{
+        width: 18px;
+        height: 18px;
+    }
+    .winch{
+        height: 160px;
+        margin-bottom: 20px;
+    }
+    .winh{
+        height: 180px;
+        margin-left: 25px;
+        margin-bottom: 15px;
+    }
+    .winp{
+        height: 140px;
+        margin-bottom: 2px;
+    }
+    .lad{
+        height: 85px;
+        margin-bottom: 40px;
+    }
+    .winkk{
+        margin-left: 20px;
+    }
+    .wio{
+        margin-left: 30px;
+    }
+    .um{
+        height: 140px;
+        margin-bottom: 55px;
+    }
+    .wigst{
+        margin-left: 15px;
+    }
+    .ure{
+        margin-left: 20px;
+        height: 210px;
+    }
+} */
